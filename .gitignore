@@ -405,6 +405,8 @@ FodyWeavers.xsd
 !.vscode/*.code-snippets
 
 # Local History for Visual Studio Code
+./idea
+*.xml
 .history/
 
 # Built Visual Studio Code Extensions
